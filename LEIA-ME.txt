@@ -1,0 +1,17 @@
+CALCULADORA DO CLUBEX — PACOTE PWA
+
+Arquivos:
+- index.html: calculadora
+- manifest.webmanifest: nome, ícone e configuração de instalação
+- sw.js: cache offline
+- icons/: ícones do app
+
+Para instalar como PWA:
+1. Publique TODOS estes arquivos em um endereço HTTPS (por exemplo, GitHub Pages).
+2. Abra o endereço publicado no Chrome do Android.
+3. Use o menu ⋮ > Instalar app (ou Adicionar à tela inicial).
+4. Abra o app uma vez com internet para que os arquivos sejam armazenados.
+5. Depois, a calculadora poderá abrir sem internet.
+
+Importante: abrir o HTML diretamente pelo gerenciador de arquivos não instala um PWA.
+O PWA precisa ser servido por HTTPS (ou localhost durante desenvolvimento).

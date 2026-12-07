@@ -1,0 +1,14 @@
+{
+  "name": "CALCULADORA DO CLUBEX by Luiz Reis",
+  "short_name": "Clubex Calc",
+  "description": "Calculadora gamer roxa do Clubex.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10091d",
+  "theme_color": "#170b2b",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
